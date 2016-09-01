@@ -2,6 +2,7 @@
 
 順番は適当。気づいたやつだけ。
 
+* [ポコねっと](http://po-co.net/?p=25442)
 * [炎上まとめ速報](http://enjo-matome.com/suisosuime-ka-kusoapuri/)
 * [ついんてーる速報](http://twintailsokuhou.blog.jp/archives/65445044.html)
 * [億ったー](http://okutta.blog.jp/archives/6086420.html)
