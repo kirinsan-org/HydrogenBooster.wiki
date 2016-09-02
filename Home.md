@@ -4,10 +4,10 @@
 
 ## 紹介記事
 
-順番は適当。気づいたやつだけ。
-
+* [netgeek](http://netgeek.biz/archives/82117)
 * [ねとらぼ](http://nlab.itmedia.co.jp/nl/articles/1609/01/news159.html)
 * [BuzzNews.JP](http://www.buzznews.jp/?p=2102194)
+* [MACOCO](http://macoco.jp/suisosui/)
 
 ## 2chまとめ
 
@@ -21,3 +21,5 @@
 * [キニ速](http://blog.livedoor.jp/kinisoku/archives/4677212.html)
 * [2chコピペ情報局](http://news.2chblog.jp/archives/51890839.html)
 * [ガハろぐ](http://gahalog.2chblog.jp/archives/52382924.html)
+
+※順不同
