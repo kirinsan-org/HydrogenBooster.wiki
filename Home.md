@@ -1,9 +1,16 @@
+## 取材を受けた記事
+
+* [J-CAST](http://www.j-cast.com/2016/09/02276816.html)
+
 ## 紹介記事
 
 順番は適当。気づいたやつだけ。
 
 * [ねとらぼ](http://nlab.itmedia.co.jp/nl/articles/1609/01/news159.html)
 * [BuzzNews.JP](http://www.buzznews.jp/?p=2102194)
+
+## 2chまとめ
+
 * [ポコねっと](http://po-co.net/?p=25442)
 * [炎上まとめ速報](http://enjo-matome.com/suisosuime-ka-kusoapuri/)
 * [ついんてーる速報](http://twintailsokuhou.blog.jp/archives/65445044.html)
