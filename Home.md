@@ -4,6 +4,7 @@
 
 ## 紹介記事
 
+* [Smaclub.jp](http://smaclub.jp/archives/49240)
 * [水素水の効果で活性酸素を除去し，健康で美しい日々を過ごそう](http://mono-info.com/suiso/hydrowatereffect/%E3%82%B9%E3%83%9E%E3%83%9B%E3%81%A7%E6%B0%B4%E7%B4%A0%E6%B0%B4%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%80%8C%E6%B0%B4%E7%B4%A0%E6%B0%B4%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%80%8D%E3%81%A3%E3%81%A6/)
 * [ねこ足ニュース](http://necoasi.com/archives/10283852.html)
 * [netgeek](http://netgeek.biz/archives/82117)
